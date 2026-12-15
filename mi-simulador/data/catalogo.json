@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "nombre": "GTA San Andreas",
+        "precio": 3500,
+        "stock": 10,
+        "imagen": "assets/img/gta-san-andreas.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Resident Evil 4",
+        "precio": 3000,
+        "stock": 5,
+        "imagen": "assets/img/re4.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "God of War II",
+        "precio": 3200,
+        "stock": 8,
+        "imagen": "assets/img/gow2.jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "Dragon Ball Z Budokai Tenkaichi 3",
+        "precio": 3000,
+        "stock": 12,
+        "imagen": "assets/img/bt3.jpg"
+    },
+    {
+        "id": 5,
+        "nombre": "Gran Turismo 3",
+        "precio": 3400,
+        "stock": 6,
+        "imagen": "assets/img/gt3.jpg"
+    }
+]

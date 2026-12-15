@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Simulador de Super-Arcade</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Estilos Toastify vía CDN -->
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <!-- Vinculacion link css -->
+    <link rel="stylesheet" href="css/style.css" />
+    <!-- Script Toastify vía CDN -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js" defer></script>
+    <!-- Vinculacion link javascript -->
+    <script src="js/storage.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+
+<body>
+    <h1 id="titulo">🎮Super-Arcade - Compra de retro juegos de PlayStation 2🎮</h1>
+    <p id="estado-carga" class="estado-carga" aria-live="polite"></p>
+    <p id="feedback-visual" class="feedback" aria-live="polite">
+        Agregá un juego desde el formulario, filtrá por nombre o armá tu carrito para confirmar la compra.
+    </p>
+    <p id="aviso-complementario" class="aviso-extra" aria-live="polite"></p>
+
+    <section class="panel-controles">
+        <form id="form-juego" class="formulario-juego">
+            <h2>Agregar juego al catálogo</h2>
+
+            <label for="input-nombre">Nombre del juego</label>
+            <input type="text" id="input-nombre" placeholder="Ej: Need for Speed Carbon" required />
+
+            <label for="input-precio">Precio ($)</label>
+            <input type="number" id="input-precio" placeholder="Ej: 3600" min="1" required />
+
+            <label for="input-stock">Stock</label>
+            <input type="number" id="input-stock" placeholder="Ej: 5" min="0" value="5" required />
+
+            <button type="submit" id="btn-agregar" class="btn">Agregar</button>
+        </form>
+
+        <div class="buscador-box">
+            <h2>Buscar y administrar datos</h2>
+
+            <label for="input-buscar">Buscar juego</label>
+            <input type="text" id="input-buscar" placeholder="Escribí un título para filtrar..." />
+
+            <div class="fila-botones">
+                <button type="button" id="btn-recargar-json" class="btn btn-secundario">
+                    Restaurar JSON
+                </button>
+                <button type="button" id="btn-vaciar-storage" class="btn btn-peligro">
+                    Vaciar storage
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section class="layout-principal">
+        <div>
+            <h2>Catálogo de juegos</h2>
+            <div id="contenedor" class="grilla-catalogo"></div>
+        </div>
+
+        <aside class="panel-carrito" aria-label="Carrito de compras">
+            <h2>Carrito de compras</h2>
+            <p class="resumen-unidades">Unidades: <strong id="cantidad-carrito">0</strong></p>
+            <div id="contenedor-carrito" class="lista-carrito"></div>
+            <div class="pie-carrito">
+                <p class="total-carrito">Total: <strong id="total-carrito">$0</strong></p>
+                <button type="button" id="btn-confirmar-compra" class="btn btn-exito">
+                    Confirmar compra
+                </button>
+                <button type="button" id="btn-vaciar-carrito" class="btn btn-secundario">
+                    Vaciar carrito
+                </button>
+            </div>
+        </aside>
+    </section>
+</body>
+
+</html>
